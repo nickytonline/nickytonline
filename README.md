@@ -11,9 +11,9 @@
 ## Latest Newsletter Posts
 
 <!-- NEWSLETTER-POST-LIST:START -->
+- [One Tip a Week: Don&#39;t Kill That Port Yet](https://one-tip-a-week.beehiiv.com/p/one-tip-a-week-don-t-kill-that-port-yet)
 - [One Tip a Week: I Switched, and I&#39;m Not Going Back](https://one-tip-a-week.beehiiv.com/p/one-tip-a-week-i-switched-and-i-m-not-going-back)
 - [One Tip a Week: Type It Once, Never Again](https://one-tip-a-week.beehiiv.com/p/one-tip-a-week-type-it-once-never-again)
-- [One Tip a Week: Put Your Coding Agent in a Box](https://one-tip-a-week.beehiiv.com/p/one-tip-a-week-put-your-coding-agent-in-a-box)
 <!-- NEWSLETTER-POST-LIST:END -->
 
 Not subscribed? [Subscribe](https://onetipaweek.com) and join other folks that are getting value from [OneTipAWeek.com](https://onetipaweek.com).
