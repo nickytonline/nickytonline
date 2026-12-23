@@ -28,7 +28,9 @@ Not subscribed? [Subscribe](https://onetipaweek.com) and join other folks that a
 
 ## Upcoming Live Streams
 
-<!-- STREAM-SCHEDULE:START --><table border="0"><tr><td><a href="https://www.youtube.com/watch?v=C8Eh4kVXvQE" title="AppSec in the Age of AI - Ahmad Sadeddin - Tue, Dec 22, 07:30 PM UTC"><img src="https://img.youtube.com/vi/C8Eh4kVXvQE/maxresdefault.jpg" alt="AppSec in the Age of AI - Ahmad Sadeddin - Tue, Dec 22, 07:30 PM UTC" width="360" height="203" loading="lazy" /></a></td><td></td></tr></table><!-- STREAM-SCHEDULE:END -->
+<!-- STREAM-SCHEDULE:START -->
+<p>No upcoming streams scheduled at the moment.</p>
+<!-- STREAM-SCHEDULE:END -->
 
 ## Latest Videos
 
