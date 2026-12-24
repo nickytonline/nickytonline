@@ -21,9 +21,9 @@ Not subscribed? [Subscribe](https://onetipaweek.com) and join other folks that a
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [I Built an Agentic Video Editor Without Reading the Code](https://www.nickyt.co/blog/i-built-an-agentic-video-editor-without-reading-the-code/)
 - [How I Travel for Work](https://www.nickyt.co/blog/how-i-travel-for-work/)
 - [Introducing Excaliclaw: A Skill for OpenClaw to Generate Excalidraw Diagrams](https://www.nickyt.co/blog/introducing-excaliclaw-a-skill-for-openclaw-to-generate-excalidraw-diagrams/)
-- [Stop Shipping Broken Env Config](https://www.nickyt.co/blog/stop-shipping-broken-env-config/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Upcoming Live Streams
