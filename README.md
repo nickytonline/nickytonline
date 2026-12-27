@@ -4,7 +4,7 @@ Hi, I'm Nick. I've been a software engineer for 20+ years and in open source for
 
 Right now I'm in developer relations at [Pomerium](https://www.pomerium.com), spending a lot of my time on security and AI.
 
-GitHub Star · Microsoft MVP · AAIF Ambassador · AWS Community Builder
+GitHub Star · AAIF Ambassador · Microsoft MVP · AWS Community Builder
 
 **[Find me everywhere online](https://www.nickyt.co/socials)**
 
