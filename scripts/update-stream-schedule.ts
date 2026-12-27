@@ -147,10 +147,6 @@ async function getUpcomingYouTubeStreams(youtube) {
 }
 
 async function generateScheduleMarkup(streams) {
-  if (streams.length === 0) {
-    return '\n<p>No upcoming streams scheduled at the moment.</p>\n';
-  }
-
   const streamItems: {link: string; title: string; thumbnailUrl: string}[] = [];
 
   for (const stream of streams) {
@@ -198,7 +194,13 @@ async function generateScheduleMarkup(streams) {
     }
   }
 
-  let markup = '<table border="0">';
+  // The heading lives inside the markers so the whole section disappears when
+  // nothing is scheduled.
+  if (streamItems.length === 0) {
+    return '\n';
+  }
+
+  let markup = '\n\n## Upcoming live streams\n\n<table border="0">';
 
   for (let i = 0; i < streamItems.length; i += 2) {
     markup += '<tr>';
@@ -213,7 +215,7 @@ async function generateScheduleMarkup(streams) {
     markup += '</tr>';
   }
 
-  markup += '</table>';
+  markup += '</table>\n\n';
   return markup;
 }
 

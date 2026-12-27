@@ -24,6 +24,8 @@ const playlists = [
   },
 ] as const;
 
+const MAX_VIDEOS = 2;
+
 const THUMBNAIL_QUALITIES = ['maxres', 'standard', 'high', 'medium', 'default'] as const;
 
 function byPublishedAtDescending(a, b) {
@@ -56,8 +58,10 @@ async function main() {
     })
     .flat();
 
-  // Newest published videos first across all playlists
-  const finalVideos = selectedVideos.sort(byPublishedAtDescending);
+  // Keep the newest published videos across all playlists
+  const finalVideos = selectedVideos
+    .sort(byPublishedAtDescending)
+    .slice(0, MAX_VIDEOS);
 
   const videosMarkup = generateVideosMarkup(finalVideos);
   const template = await getTemplate();
