@@ -1,4 +1,4 @@
-<img width="3168" height="792" alt="linkedin-banner" src="https://github.com/user-attachments/assets/a8e82df4-29de-4e05-a138-7c88ef31c146" alt="Developer. Advocate. Builder. GitHub Star AAIF Ambassador Microsoft MVP AWS Community Builder Zero Trust  ·  Agentic AI  ·  MCP  ·  Open Source @nickytonline nickyt.co" />
+<a href="https://www.nickyt.co"><img src="./github-banner.png" width="100%" alt="nickyt.co: I build things and share what I learn. Software dev, developer advocate, web, AI, security, open source." /></a>
 
 <br />
 
