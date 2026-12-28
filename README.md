@@ -31,9 +31,9 @@ GitHub Star · AAIF Ambassador · Microsoft MVP · AWS Community Builder
 **From my newsletter, [One Tip a Week](https://onetipaweek.com)**
 
 <!-- NEWSLETTER-POST-LIST:START -->
+- [One Tip a Week: Stop Juggling Three Database Apps](https://one-tip-a-week.beehiiv.com/p/one-tip-a-week-stop-juggling-three-database-apps)
 - [One Tip a Week: Don&#39;t Kill That Port Yet](https://one-tip-a-week.beehiiv.com/p/one-tip-a-week-don-t-kill-that-port-yet)
 - [One Tip a Week: I Switched, and I&#39;m Not Going Back](https://one-tip-a-week.beehiiv.com/p/one-tip-a-week-i-switched-and-i-m-not-going-back)
-- [One Tip a Week: Type It Once, Never Again](https://one-tip-a-week.beehiiv.com/p/one-tip-a-week-type-it-once-never-again)
 <!-- NEWSLETTER-POST-LIST:END -->
 
 ## Latest videos
