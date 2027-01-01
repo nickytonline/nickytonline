@@ -23,9 +23,9 @@ GitHub Star · AAIF Ambassador · Microsoft MVP · AWS Community Builder
 **From the blog**
 
 <!-- BLOG-POST-LIST:START -->
+- [My 2026 Year in Review](https://www.nickyt.co/blog/my-2026-year-in-review/)
 - [I Built an Agentic Video Editor Without Reading the Code](https://www.nickyt.co/blog/i-built-an-agentic-video-editor-without-reading-the-code/)
 - [How I Travel for Work](https://www.nickyt.co/blog/how-i-travel-for-work/)
-- [Introducing Excaliclaw: A Skill for OpenClaw to Generate Excalidraw Diagrams](https://www.nickyt.co/blog/introducing-excaliclaw-a-skill-for-openclaw-to-generate-excalidraw-diagrams/)
 <!-- BLOG-POST-LIST:END -->
 
 **From my newsletter, [One Tip a Week](https://onetipaweek.com)**
